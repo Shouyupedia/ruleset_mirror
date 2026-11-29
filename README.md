@@ -20,13 +20,13 @@ another push-triggered workflow run.
 <!-- BEGIN_GUARD_REPORT -->
 ## Auto Update Guard Report
 
-- Updated from: `1734112a0d3bc292d29e768d80360957ca07de7e`
-- Upstream head: `c1a0638df2e801685c72e6cc4b872afb70ffb387`
-- Time (UTC): 2026-11-29 07:30:49Z
+- Updated from: `3d1b9b276f46fc57a4ad77caf8bac79d7785e5f6`
+- Upstream head: `c086b4b5e2225034d34161b9c9427dcaea351334`
+- Time (UTC): 2026-11-29 20:34:18Z
 - Threshold: 0.5
 - Min changed lines: 10
 - Force update: false
-- Updated files: 15
+- Updated files: 18
 - Added files: 0
 - Upstream deleted but kept: 0
 - Skipped files (ratio>0.5 AND changed>=10): 0

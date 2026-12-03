@@ -20,9 +20,9 @@ another push-triggered workflow run.
 <!-- BEGIN_GUARD_REPORT -->
 ## Auto Update Guard Report
 
-- Updated from: `29160176f04d67a5b5c97d1a6f4ce82c1884e3d0`
-- Upstream head: `f343af2b7e7a37b541424c0d740069c7a8c29306`
-- Time (UTC): 2026-12-02 02:38:55Z
+- Updated from: `4bbb7ffee5c01b88a7e60abb4784a491bcb72fd8`
+- Upstream head: `d5adca31ab52d0a607fcee669b0d726a7bb0d116`
+- Time (UTC): 2026-12-03 07:28:04Z
 - Threshold: 0.5
 - Min changed lines: 10
 - Force update: false
@@ -32,8 +32,8 @@ another push-triggered workflow run.
 - Skipped files (ratio>0.5 AND changed>=10): 3
 
 ### Skipped file list
-- `Clash/ip/china_ip_ipv6.txt` (ratio=1.1647, changed=4031, add=928, del=3103, base_lines=3461, new_lines=1286)
-- `List/ip/china_ip_ipv6.conf` (ratio=1.1644, changed=4031, add=928, del=3103, base_lines=3462, new_lines=1287)
-- `sing-box/ip/china_ip_ipv6.json` (ratio=1.1650, changed=4025, add=925, del=3100, base_lines=3455, new_lines=1280)
+- `Clash/ip/china_ip_ipv6.txt` (ratio=1.1696, changed=4048, add=945, del=3103, base_lines=3461, new_lines=1303)
+- `List/ip/china_ip_ipv6.conf` (ratio=1.1693, changed=4048, add=945, del=3103, base_lines=3462, new_lines=1304)
+- `sing-box/ip/china_ip_ipv6.json` (ratio=1.1699, changed=4042, add=942, del=3100, base_lines=3455, new_lines=1297)
 
 <!-- END_GUARD_REPORT -->

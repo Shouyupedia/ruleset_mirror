@@ -20,9 +20,9 @@ another push-triggered workflow run.
 <!-- BEGIN_GUARD_REPORT -->
 ## Auto Update Guard Report
 
-- Updated from: `7ff6c0797e2ca6e32f7fb8a75f65c8a866a0139d`
-- Upstream head: `bf3cf63a276df63838fcd9dee0525212f726fa98`
-- Time (UTC): 2026-12-06 20:34:19Z
+- Updated from: `ea775d3a3469d2d18ef3fd3ef03da2c013863898`
+- Upstream head: `d3b7e535466eea1ecd241168f9b7ab5f41698deb`
+- Time (UTC): 2026-12-07 08:18:53Z
 - Threshold: 0.5
 - Min changed lines: 10
 - Force update: false
@@ -32,11 +32,11 @@ another push-triggered workflow run.
 - Skipped files (ratio>0.5 AND changed>=10): 6
 
 ### Skipped file list
-- `Clash/domainset/reject_extra.txt` (ratio=0.7356, changed=264289, add=263976, del=313, base_lines=95628, new_lines=359291)
+- `Clash/domainset/reject_extra.txt` (ratio=0.7355, changed=264180, add=263867, del=313, base_lines=95628, new_lines=359182)
 - `Clash/ip/china_ip_ipv6.txt` (ratio=1.1699, changed=4049, add=946, del=3103, base_lines=3461, new_lines=1304)
-- `List/domainset/reject_extra.conf` (ratio=0.7356, changed=264289, add=263976, del=313, base_lines=95628, new_lines=359291)
+- `List/domainset/reject_extra.conf` (ratio=0.7355, changed=264180, add=263867, del=313, base_lines=95628, new_lines=359182)
 - `List/ip/china_ip_ipv6.conf` (ratio=1.1696, changed=4049, add=946, del=3103, base_lines=3462, new_lines=1305)
-- `sing-box/domainset/reject_extra.json` (ratio=0.7352, changed=264282, add=263972, del=310, base_lines=95802, new_lines=359464)
+- `sing-box/domainset/reject_extra.json` (ratio=0.7351, changed=264173, add=263863, del=310, base_lines=95802, new_lines=359355)
 - `sing-box/ip/china_ip_ipv6.json` (ratio=1.1702, changed=4043, add=943, del=3100, base_lines=3455, new_lines=1298)
 
 <!-- END_GUARD_REPORT -->

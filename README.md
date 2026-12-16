@@ -20,9 +20,9 @@ another push-triggered workflow run.
 <!-- BEGIN_GUARD_REPORT -->
 ## Auto Update Guard Report
 
-- Updated from: `13417fcc7709c4b8b36132b8de8b97fccc5d92a6`
-- Upstream head: `f6a171a0a638393d01336e0b2cdf4d26c1868b50`
-- Time (UTC): 2026-12-15 13:58:21Z
+- Updated from: `3f9c1026e9498279ed84b49337d15f3de82fcbad`
+- Upstream head: `62fe8259414127f8f49a283680d0f5f9b5bd5669`
+- Time (UTC): 2026-12-16 08:36:38Z
 - Threshold: 0.5
 - Min changed lines: 10
 - Force update: false
@@ -32,12 +32,12 @@ another push-triggered workflow run.
 - Skipped files (ratio>0.5 AND changed>=10): 7
 
 ### Skipped file list
-- `Clash/domainset/reject_extra.txt` (ratio=0.7481, changed=272031, add=270010, del=2021, base_lines=95628, new_lines=363617)
-- `Clash/ip/china_ip_ipv6.txt` (ratio=1.2557, changed=4346, add=1242, del=3104, base_lines=3461, new_lines=1599)
-- `List/domainset/reject_extra.conf` (ratio=0.7481, changed=272031, add=270010, del=2021, base_lines=95628, new_lines=363617)
-- `List/ip/china_ip_ipv6.conf` (ratio=1.2553, changed=4346, add=1242, del=3104, base_lines=3462, new_lines=1600)
+- `Clash/domainset/reject_extra.txt` (ratio=0.7486, changed=272554, add=270504, del=2050, base_lines=95628, new_lines=364082)
+- `Clash/ip/china_ip_ipv6.txt` (ratio=1.1716, changed=4055, add=951, del=3104, base_lines=3461, new_lines=1308)
+- `List/domainset/reject_extra.conf` (ratio=0.7486, changed=272554, add=270504, del=2050, base_lines=95628, new_lines=364082)
+- `List/ip/china_ip_ipv6.conf` (ratio=1.1713, changed=4055, add=951, del=3104, base_lines=3462, new_lines=1309)
 - `Mock/www-googlesyndication-com_adsbygoogle.js` (ratio=0.9798, changed=291, add=249, del=42, base_lines=90, new_lines=297)
-- `sing-box/domainset/reject_extra.json` (ratio=0.7478, changed=272031, add=270013, del=2018, base_lines=95802, new_lines=363797)
-- `sing-box/ip/china_ip_ipv6.json` (ratio=1.2562, changed=4340, add=1239, del=3101, base_lines=3455, new_lines=1593)
+- `sing-box/domainset/reject_extra.json` (ratio=0.7482, changed=272554, add=270507, del=2047, base_lines=95802, new_lines=364262)
+- `sing-box/ip/china_ip_ipv6.json` (ratio=1.1719, changed=4049, add=948, del=3101, base_lines=3455, new_lines=1302)
 
 <!-- END_GUARD_REPORT -->

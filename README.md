@@ -20,9 +20,9 @@ another push-triggered workflow run.
 <!-- BEGIN_GUARD_REPORT -->
 ## Auto Update Guard Report
 
-- Updated from: `df82ea678ed87dcd6b4b709eb6ac25d705a4feda`
-- Upstream head: `d97ee9c50ca4751fa803fe447f03528010804faa`
-- Time (UTC): 2027-01-02 06:25:47Z
+- Updated from: `2ee49c17277d55342435b7828ae5af504713b1c4`
+- Upstream head: `9026da8ea8c47f57828c4f60673ee351e36a4403`
+- Time (UTC): 2027-01-02 18:26:22Z
 - Threshold: 0.5
 - Min changed lines: 10
 - Force update: false
@@ -32,8 +32,8 @@ another push-triggered workflow run.
 - Skipped files (ratio>0.5 AND changed>=10): 31
 
 ### Skipped file list
-- `Clash/domainset/reject_extra.txt` (ratio=0.7609, changed=277689, add=273498, del=4191, base_lines=95628, new_lines=364935)
-- `Clash/ip/china_ip_ipv6.txt` (ratio=1.1762, changed=4071, add=964, del=3107, base_lines=3461, new_lines=1318)
+- `Clash/domainset/reject_extra.txt` (ratio=0.7611, changed=277676, add=273450, del=4226, base_lines=95628, new_lines=364852)
+- `Clash/ip/china_ip_ipv6.txt` (ratio=1.2514, changed=4331, add=1224, del=3107, base_lines=3461, new_lines=1578)
 - `Clash/ip/telegram_asn.txt` (ratio=0.6500, changed=13, add=6, del=7, base_lines=20, new_lines=19)
 - `Clash/non_ip/cdn.txt` (ratio=1.2828, changed=127, add=63, del=64, base_lines=99, new_lines=98)
 - `Clash/non_ip/domestic_cdn.txt` (ratio=0.7862, changed=125, add=112, del=13, base_lines=60, new_lines=159)
@@ -43,8 +43,8 @@ another push-triggered workflow run.
 - `LegacyClashPremium/non_ip/cdn.txt` (ratio=0.8684, changed=33, add=16, del=17, base_lines=38, new_lines=37)
 - `LegacyClashPremium/non_ip/domestic_cdn.txt` (ratio=0.7911, changed=125, add=112, del=13, base_lines=59, new_lines=158)
 - `LegacyClashPremium/non_ip/reject.txt` (ratio=0.6341, changed=253, add=126, del=127, base_lines=399, new_lines=398)
-- `List/domainset/reject_extra.conf` (ratio=0.7609, changed=277689, add=273498, del=4191, base_lines=95628, new_lines=364935)
-- `List/ip/china_ip_ipv6.conf` (ratio=1.1762, changed=4072, add=964, del=3108, base_lines=3462, new_lines=1318)
+- `List/domainset/reject_extra.conf` (ratio=0.7611, changed=277676, add=273450, del=4226, base_lines=95628, new_lines=364852)
+- `List/ip/china_ip_ipv6.conf` (ratio=1.2513, changed=4332, add=1224, del=3108, base_lines=3462, new_lines=1578)
 - `List/ip/telegram_asn.conf` (ratio=0.6500, changed=13, add=6, del=7, base_lines=20, new_lines=19)
 - `List/non_ip/cdn.conf` (ratio=1.2828, changed=127, add=63, del=64, base_lines=99, new_lines=98)
 - `List/non_ip/domestic_cdn.conf` (ratio=0.7862, changed=125, add=112, del=13, base_lines=60, new_lines=159)
@@ -55,8 +55,8 @@ another push-triggered workflow run.
 - `Surfboard/non_ip/cdn.conf` (ratio=0.8684, changed=33, add=16, del=17, base_lines=38, new_lines=37)
 - `Surfboard/non_ip/domestic_cdn.conf` (ratio=0.7911, changed=125, add=112, del=13, base_lines=59, new_lines=158)
 - `Surfboard/non_ip/reject.conf` (ratio=0.6341, changed=253, add=126, del=127, base_lines=399, new_lines=398)
-- `sing-box/domainset/reject_extra.json` (ratio=0.7613, changed=277835, add=273497, del=4338, base_lines=95802, new_lines=364961)
-- `sing-box/ip/china_ip_ipv6.json` (ratio=1.1768, changed=4066, add=963, del=3103, base_lines=3455, new_lines=1315)
+- `sing-box/domainset/reject_extra.json` (ratio=0.7614, changed=277822, add=273449, del=4373, base_lines=95802, new_lines=364878)
+- `sing-box/ip/china_ip_ipv6.json` (ratio=1.2521, changed=4326, add=1223, del=3103, base_lines=3455, new_lines=1575)
 - `sing-box/non_ip/cdn.json` (ratio=1.0270, changed=38, add=16, del=22, base_lines=37, new_lines=31)
 - `sing-box/non_ip/domestic_cdn.json` (ratio=0.7677, changed=119, add=109, del=10, base_lines=56, new_lines=155)
 - `sing-box/non_ip/my_git.json` (ratio=0.6875, changed=11, add=2, del=9, base_lines=16, new_lines=9)
